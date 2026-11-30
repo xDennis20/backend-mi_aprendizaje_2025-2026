@@ -42,8 +42,8 @@ def merge_k_lists(lists: list[Optional[ListNode]]) -> Optional[ListNode]:
 
     while len(lists) > 1:
         ronda_siguiente = []
-        for i in range(0,len(lists) - 1,2):
-            if i + 1 <= len(lists):
+        for i in range(0,len(lists),2):
+            if i + 1 < len(lists):
                 l1 = lists[i]
                 l2 = lists[i + 1]
                 list_ordenada = merge_two_lists(l1, l2)
